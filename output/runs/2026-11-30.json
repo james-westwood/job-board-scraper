@@ -1,0 +1,230 @@
+{
+  "run_metadata": {
+    "run_started_utc": "2026-11-30T14:53:27Z",
+    "run_finished_utc": "2026-11-30T14:54:34Z",
+    "scraper_version": "1.0.0",
+    "companies_attempted": 34,
+    "companies_succeeded": 28,
+    "total_postings_seen": 620,
+    "total_postings_matched": 3,
+    "total_postings_excluded_non_uk": 4,
+    "total_near_misses": 9,
+    "uk_filter_enabled": true,
+    "companies_failed": [
+      {
+        "name": "NESO (National Energy System Operator)",
+        "url": "https://neso.wd103.myworkdayjobs.com/Careers",
+        "error": "RetryableStatus: HTTP 429 from https://neso.wd103.myworkdayjobs.com/wday/cxs/neso/Careers/jobs"
+      },
+      {
+        "name": "ScottishPower",
+        "url": "https://www.scottishpower.jobs/",
+        "error": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.scottishpower.jobs/\", waiting until \"commit\"\n"
+      },
+      {
+        "name": "Anglian Water",
+        "url": "https://www.anglianwater.co.uk/careers/",
+        "error": "BlockedError: blocked by anti-bot interstitial; needs a manual check"
+      },
+      {
+        "name": "South East Water",
+        "url": "https://southeastwater.wd103.myworkdayjobs.com/South_East_Water_Careers_site",
+        "error": "RetryableStatus: HTTP 429 from https://southeastwater.wd103.myworkdayjobs.com/wday/cxs/southeastwater/South_East_Water_Careers_site/jobs"
+      },
+      {
+        "name": "Centrica Energy",
+        "url": "https://centrica.wd3.myworkdayjobs.com/Centrica",
+        "error": "RetryableStatus: HTTP 429 from https://centrica.wd3.myworkdayjobs.com/wday/cxs/centrica/Centrica/jobs"
+      },
+      {
+        "name": "Teledyne Energy Systems",
+        "url": "https://flir.wd1.myworkdayjobs.com/flircareers",
+        "error": "RetryableStatus: HTTP 429 from https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/jobs"
+      }
+    ],
+    "companies_no_postings": [
+      {
+        "name": "ev.energy",
+        "url": "https://evenergy.careers.hibob.com/jobs"
+      },
+      {
+        "name": "GRIDSERVE",
+        "url": "https://www.gridserve.com/careers/"
+      },
+      {
+        "name": "Previsico",
+        "url": "https://previsico.com/careers/"
+      },
+      {
+        "name": "Southern Water",
+        "url": "https://www.southernwater.co.uk/careers"
+      },
+      {
+        "name": "BeZero Carbon",
+        "url": "https://bezerocarbon.notion.site/Careers-at-BeZero-Carbon-27ecc087c48c80f68544d42982f24bb8"
+      },
+      {
+        "name": "Space Intelligence",
+        "url": "https://www.space-intelligence.com/careers/"
+      },
+      {
+        "name": "Treeconomy",
+        "url": "https://www.treeconomy.co/"
+      },
+      {
+        "name": "Piclo",
+        "url": "https://www.piclo.com/careers"
+      },
+      {
+        "name": "Flexitricity",
+        "url": "https://flexitricity.com/about/careers"
+      },
+      {
+        "name": "GridBeyond",
+        "url": "https://gridbeyond.com/about-us-2/careers-2/"
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "company": "Ecotricity",
+      "title": "Data Engineer",
+      "location": null,
+      "location_region": "unknown",
+      "work_arrangement": "hybrid",
+      "work_arrangement_detail": null,
+      "work_arrangement_confidence": "stated",
+      "salary_raw": "£40,000 to £60,000",
+      "salary_min_gbp": 40000,
+      "salary_max_gbp": 60000,
+      "url": "https://jobs.ecotricity.co.uk/vacancies/2873/data-engineer.html",
+      "job_id": "scrape:ecotricity:95499ac0a3ec",
+      "scraped_at_utc": "2026-11-30T14:53:39Z",
+      "matched_keyword": "data engineer"
+    },
+    {
+      "company": "ICAP Energy AS",
+      "title": "Market Data Engineer, Parameta Solutions",
+      "location": "London",
+      "location_region": "uk",
+      "work_arrangement": "onsite",
+      "work_arrangement_detail": null,
+      "work_arrangement_confidence": "inferred",
+      "salary_raw": null,
+      "salary_min_gbp": null,
+      "salary_max_gbp": null,
+      "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Market-Data-Engineer--Parameta-Solutions_R6008",
+      "job_id": "scrape:icap-energy-as:a89bf6b7f584",
+      "scraped_at_utc": "2026-11-30T14:53:56Z",
+      "matched_keyword": "data engineer"
+    },
+    {
+      "company": "AECOM",
+      "title": "AI Engineering",
+      "location": null,
+      "location_region": "unknown",
+      "work_arrangement": null,
+      "work_arrangement_detail": null,
+      "work_arrangement_confidence": "unknown",
+      "salary_raw": null,
+      "salary_min_gbp": null,
+      "salary_max_gbp": null,
+      "url": "https://aecom.com/careers/ai-engineering/",
+      "job_id": "scrape:aecom:2bfadf11ee61",
+      "scraped_at_utc": "2026-11-30T14:54:19Z",
+      "matched_keyword": "ai engineer"
+    }
+  ],
+  "near_misses": [
+    {
+      "company": "BP Pulse",
+      "title": "Data Strategist",
+      "location": "United Kingdom - London",
+      "location_region": "uk",
+      "url": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/United-Kingdom---London/Data-Strategist_RQ117941-2",
+      "job_id": "scrape:bp-pulse:ec8eb045a016",
+      "scraped_at_utc": "2026-11-30T14:53:48Z",
+      "near_miss_token": "data"
+    },
+    {
+      "company": "ICAP Energy AS",
+      "title": "Client Data Analyst 1",
+      "location": "Belfast",
+      "location_region": "uk",
+      "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Client-Data-Analyst-1_R6074",
+      "job_id": "scrape:icap-energy-as:c11b94dbe225",
+      "scraped_at_utc": "2026-11-30T14:53:56Z",
+      "near_miss_token": "data"
+    },
+    {
+      "company": "ICAP Energy AS",
+      "title": "Associate Quantitative Engineer",
+      "location": "London",
+      "location_region": "uk",
+      "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Associate-Quantitative-Engineer_R5968",
+      "job_id": "scrape:icap-energy-as:2e5465a20821",
+      "scraped_at_utc": "2026-11-30T14:53:56Z",
+      "near_miss_token": "quantitative"
+    },
+    {
+      "company": "AECOM",
+      "title": "ANZ AI Solutions Lead",
+      "location": null,
+      "location_region": "unknown",
+      "url": "https://aecom.jobs/fortitude-valley-aus/anz-ai-solutions-lead/2D2F26BE661D47C793F3D47941B1230A/job/",
+      "job_id": "scrape:aecom:610d26195d96",
+      "scraped_at_utc": "2026-11-30T14:54:15Z",
+      "near_miss_token": "ai"
+    },
+    {
+      "company": "AECOM",
+      "title": "Chemist - Data Management",
+      "location": null,
+      "location_region": "unknown",
+      "url": "https://aecom.jobs/bengaluru-ind/chemist-data-management/78F658DE6FC545F69C6DD72AC19E7C91/job/",
+      "job_id": "scrape:aecom:92e38f535f08",
+      "scraped_at_utc": "2026-11-30T14:54:15Z",
+      "near_miss_token": "data"
+    },
+    {
+      "company": "AECOM",
+      "title": "Electrical Technical Director (Data Centres)",
+      "location": null,
+      "location_region": "unknown",
+      "url": "https://aecom.jobs/croydon-gbr/electrical-technical-director-data-centres/28FE1A4DB9E54F0CBA3FAD0BA5C66DDA/job/",
+      "job_id": "scrape:aecom:4485e8e40ed5",
+      "scraped_at_utc": "2026-11-30T14:54:15Z",
+      "near_miss_token": "data"
+    },
+    {
+      "company": "AECOM",
+      "title": "Electrical Technical Director (Data Centres)",
+      "location": null,
+      "location_region": "unknown",
+      "url": "https://aecom.jobs/birmingham-gbr/electrical-technical-director-data-centres/134A926D5AB8433D8C3342E25EF09EFB/job/",
+      "job_id": "scrape:aecom:b00c132ca2e2",
+      "scraped_at_utc": "2026-11-30T14:54:15Z",
+      "near_miss_token": "data"
+    },
+    {
+      "company": "Workiva",
+      "title": "Senior Software Engineer - AI Enablement",
+      "location": "5 Locations",
+      "location_region": "unknown",
+      "url": "https://workiva.wd503.myworkdayjobs.com/careers/job/Ames/Senior-Software-Engineer---AI-Enablement_R12336-1",
+      "job_id": "scrape:workiva:0cdcb7ba2c2b",
+      "scraped_at_utc": "2026-11-30T14:54:01Z",
+      "near_miss_token": "ai"
+    },
+    {
+      "company": "Workiva",
+      "title": "Principal Solutions Consultant - AI",
+      "location": "2 Locations",
+      "location_region": "unknown",
+      "url": "https://workiva.wd503.myworkdayjobs.com/careers/job/London/Principal-Solutions-Consultant---AI_R12432",
+      "job_id": "scrape:workiva:1507361fd1b7",
+      "scraped_at_utc": "2026-11-30T14:54:01Z",
+      "near_miss_token": "ai"
+    }
+  ]
+}
