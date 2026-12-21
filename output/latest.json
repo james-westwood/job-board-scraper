@@ -1,14 +1,14 @@
 {
   "run_metadata": {
-    "run_started_utc": "2026-12-14T20:23:40Z",
-    "run_finished_utc": "2026-12-14T20:24:46Z",
+    "run_started_utc": "2026-12-21T11:30:05Z",
+    "run_finished_utc": "2026-12-21T11:31:14Z",
     "scraper_version": "1.0.0",
     "companies_attempted": 34,
     "companies_succeeded": 27,
     "total_postings_seen": 436,
-    "total_postings_matched": 3,
+    "total_postings_matched": 1,
     "total_postings_excluded_non_uk": 4,
-    "total_near_misses": 11,
+    "total_near_misses": 2,
     "uk_filter_enabled": true,
     "companies_failed": [
       {
@@ -57,10 +57,6 @@
         "url": "https://www.gridserve.com/careers/"
       },
       {
-        "name": "Connected Kerb",
-        "url": "https://www.connectedkerb.com/careers"
-      },
-      {
         "name": "Previsico",
         "url": "https://previsico.com/careers/"
       },
@@ -96,38 +92,6 @@
   },
   "jobs": [
     {
-      "company": "Renewable Energy Systems (RES)",
-      "title": "Data Scientist",
-      "location": null,
-      "location_region": "unknown",
-      "work_arrangement": null,
-      "work_arrangement_detail": null,
-      "work_arrangement_confidence": "unknown",
-      "salary_raw": null,
-      "salary_min_gbp": null,
-      "salary_max_gbp": null,
-      "url": "https://www.res-group.com/job/oiwcBfwl",
-      "job_id": "scrape:renewable-energy-systems-res:4ace9f09737b",
-      "scraped_at_utc": "2026-12-14T20:24:11Z",
-      "matched_keyword": "data scientist"
-    },
-    {
-      "company": "ICAP Energy AS",
-      "title": "Market Data Engineer, Parameta Solutions",
-      "location": "London",
-      "location_region": "uk",
-      "work_arrangement": "onsite",
-      "work_arrangement_detail": null,
-      "work_arrangement_confidence": "inferred",
-      "salary_raw": null,
-      "salary_min_gbp": null,
-      "salary_max_gbp": null,
-      "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Market-Data-Engineer--Parameta-Solutions_R6008",
-      "job_id": "scrape:icap-energy-as:a89bf6b7f584",
-      "scraped_at_utc": "2026-12-14T20:24:05Z",
-      "matched_keyword": "data engineer"
-    },
-    {
       "company": "AECOM",
       "title": "AI Engineering",
       "location": null,
@@ -140,109 +104,19 @@
       "salary_max_gbp": null,
       "url": "https://aecom.com/careers/ai-engineering/",
       "job_id": "scrape:aecom:2bfadf11ee61",
-      "scraped_at_utc": "2026-12-14T20:24:26Z",
+      "scraped_at_utc": "2026-12-21T11:30:55Z",
       "matched_keyword": "ai engineer"
     }
   ],
   "near_misses": [
     {
       "company": "AECOM",
-      "title": "Senior Architect (Licensed Building Architect), Data Centers - Remote (U.S.)",
+      "title": "Mechanical Engineering Lead, Data Centers - Remote (U.S.)",
       "location": null,
       "location_region": "unknown",
-      "url": "https://aecom.jobs/phoenix-az/senior-architect-licensed-building-architect-data-centers-remote-us/D9B2E0DF7E674D7D899BB104C1D1F7CB/job/",
-      "job_id": "scrape:aecom:ebdf7747700f",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Senior BIM Manager, Data Centers - Remote (U.S.)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/nashville-tn/senior-bim-manager-data-centers-remote-us/A95323E2F43149278A8AE11897E26185/job/",
-      "job_id": "scrape:aecom:4f85d2b4a982",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Senior Architect (Licensed Building Architect), Data Centers - Remote (U.S.)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/chicago-il/senior-architect-licensed-building-architect-data-centers-remote-us/510E3AD900FE4B5EBD88BD447782AB1C/job/",
-      "job_id": "scrape:aecom:ab01583cb283",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Senior Architect (Licensed Building Architect), Data Centers - Remote (U.S.)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/new-york-ny/senior-architect-licensed-building-architect-data-centers-remote-us/5850B61844CA413FA2F8626F739A4C8D/job/",
-      "job_id": "scrape:aecom:461d06d94cb2",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Client Portfolio Manager, Data Centers - Remote (U.S.)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/dallas-tx/client-portfolio-manager-data-centers-remote-us/223E9073AE124B5C8E4A808E061E8853/job/",
-      "job_id": "scrape:aecom:abd89adb1b74",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Associate Director, Lead Architect Data Centers",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/bucharest-rom/associate-director-lead-architect-data-centers/1E14F9AECF614D4484D8AEFBAEDDC4C2/job/",
-      "job_id": "scrape:aecom:e6d4844f5b88",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Senior BIM Manager, Data Centers - Remote (U.S.)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/austin-tx/senior-bim-manager-data-centers-remote-us/99385A9233A14E8E9C1664EF42589D58/job/",
-      "job_id": "scrape:aecom:1d56620e930b",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Senior Architect (Licensed Building Architect), Data Centers - Remote (U.S.)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/atlanta-ga/senior-architect-licensed-building-architect-data-centers-remote-us/686D666E2DE345D9A78FA53BA08A43BF/job/",
-      "job_id": "scrape:aecom:bdc7915cd903",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Mechanical Engineer, Data Centers",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/burnaby-bc/mechanical-engineer-data-centers/E8E364FF77A74135A90981E83A9EAF09/job/",
-      "job_id": "scrape:aecom:2fa748925742",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
-      "near_miss_token": "data"
-    },
-    {
-      "company": "AECOM",
-      "title": "Principal Extra Low Voltage Engineer (Data Center TSG)",
-      "location": null,
-      "location_region": "unknown",
-      "url": "https://aecom.jobs/bucharest-rom/principal-extra-low-voltage-engineer-data-center-tsg/E3292F67ADA0488989547A1BDC500A68/job/",
-      "job_id": "scrape:aecom:8be8b69defa0",
-      "scraped_at_utc": "2026-12-14T20:24:23Z",
+      "url": "https://aecom.jobs/phoenix-az/mechanical-engineering-lead-data-centers-remote-us/3E71E9B848E64C498E3E0ED56F57908A/job/",
+      "job_id": "scrape:aecom:0d12701e6b4f",
+      "scraped_at_utc": "2026-12-21T11:30:52Z",
       "near_miss_token": "data"
     },
     {
@@ -252,7 +126,7 @@
       "location_region": "unknown",
       "url": "https://workiva.wd503.myworkdayjobs.com/careers/job/London/Principal-Solutions-Consultant---AI_R12432",
       "job_id": "scrape:workiva:1507361fd1b7",
-      "scraped_at_utc": "2026-12-14T20:24:12Z",
+      "scraped_at_utc": "2026-12-21T11:30:35Z",
       "near_miss_token": "ai"
     }
   ]
